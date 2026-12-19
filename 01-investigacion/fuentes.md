@@ -5,7 +5,7 @@
 ---
 
 ## Búsqueda 1
-- **Pregunta que hice:**
+- **Pregunta que hice:**cuales son los Riesgos habituales en alojamientos turísticos y en actividades de naturaleza en cuanto a tematicas de seguros en Argentina
 - **Dato obtenido:**
 
 ## Búsqueda 2
