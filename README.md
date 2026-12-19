@@ -23,8 +23,8 @@ Armar, dentro de este repositorio, el **módulo de tu tecnicatura** del caso *Ec
 
 ### Etapa 0 · Preparación
 1. Hacé clic en **Use this template → Create a new repository**. Nombre: `examen-final-informatica-APELLIDO`. Visibilidad: **Public**.
-2. Completá `00-estudiante.md`.
-3. **Commit:** `etapa 0: datos del estudiante`
+2. Completá `Rojas Elian`.
+3. **Commit:** `43015780`
 
 ### Etapa 1 · Investigación con Perplexity
 1. Abrí un hilo nuevo en Perplexity y hacé las **3 búsquedas** de tu consigna, una a continuación de la otra en el mismo hilo.
