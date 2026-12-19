@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/Gestion-de-riesgos-y-coberturas-de-seguro-1h6xizv983p603q
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
