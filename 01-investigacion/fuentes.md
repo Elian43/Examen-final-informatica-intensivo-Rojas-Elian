@@ -40,9 +40,27 @@ Exclusiones del seguro de accidentes: las pólizas listan daños excluidos salvo
 Para los requisitos legales por jurisdicción, remito al marco normativo que te di antes: Ley 20.091, Parques Nacionales, y las resoluciones de Mendoza y Neuquén
 
 ## Búsqueda 2
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** Coberturas aplicables: responsabilidad civil, incendio, accidentes personales y asistencia al viajero.
+- **Dato obtenido:** Cada cobertura responde a un riesgo distinto. Las tres primeras protegen al alojamiento o al operador, y la asistencia al viajero protege al turista.
+
+Responsabilidad civil (RC)
+Alojamiento: la RC de explotación puede responder por caídas, accidentes en zonas comunes o piscina e intoxicaciones ligadas a la restauración. Solo cubre dentro de la actividad declarada y de las condiciones contratadas .
+
+Actividades de aventura: las aventuras organizadas por terceros sin seguro propio suelen quedar fuera de la póliza del alojamiento .
+
+Turismo activo: algunas comunidades autónomas españolas exigen por ley un seguro obligatorio de RC y de accidentes. Sin él no se puede ejercer legalmente la actividad regulada.
+
+RC privada del turista: algunos seguros de aventura la incluyen como extra, con exclusiones en espeleología, tiro y actividades con vehículos a motor. Algunas asistencias al viajero también responden por daños a terceros.
 
 ## Búsqueda 3
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:Marco regulatorio del seguro en la Argentina (Superintendencia de Seguros de la Nación) y exigencias de seguro para prestadores turísticos
+- **Dato obtenido:**En Argentina no hay una norma nacional única que obligue a todos los prestadores turísticos a tener seguro. Las exigencias vienen de leyes sectoriales, de normas provinciales y de las reglas de las áreas protegidas. Eso surge de las normas que encontré, y no hallé ninguna que diga lo contrario.
+
+Marco general del seguro
+Ley 20.091 regula el funcionamiento de las entidades aseguradoras y su control. Somete la actividad aseguradora y reaseguradora en todo el territorio nacional a su régimen y a la autoridad de control que crea.
+
+Superintendencia de Seguros de la Nación (SSN) ejerce el control de todos los entes aseguradores, según el art. 64.
+
+Ley 17.418 regula el contrato de seguro.
+
+Ley 22.400 establece el marco de actuación de los productores asesores de seguros.
